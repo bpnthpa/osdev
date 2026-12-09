@@ -13,8 +13,9 @@ with UEFI or BIOS and gives the kernel a framebuffer instead of VGA text mode.
 - **Timers:** TSC and APIC timers, calibrated against the PIT.
 - **Test runner for bootloader 0.11:** a host-side runner that builds a disk
   image for each test and boots it in QEMU (UEFI with OVMF, or BIOS).
-- **Integration tests:** boot, panic, double fault, stack overflow, heap
-  allocation and display.
+- **Tests on the new bootloader:** the tutorial's tests ported to bootloader 0.11
+  as integration tests, booted in QEMU (UEFI, or BIOS) by a runner in
+  `src/bin/runner.rs`.
 
 Also included, following the tutorial: GDT and IDT, CPU exceptions, paging,
 frame allocation, heap allocators and an async task executor with keyboard
