@@ -1,0 +1,9 @@
+[unstable]
+bindeps = true
+
+[target.x86_64-unknown-none]
+runner = "cargo run  -p blog_os --bin runner --"
+
+[alias]
+ktest = "test -p kernel --target x86_64-unknown-none"
+
